@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "React Router",
+    "text": "React Router used for routing"
+  },
+  {
+    "id": 2,
+    "title": "React Hooks",
+    "text": "useState и useEffect helps controlling state and side effects."
+  },
+  {
+    "id": 3,
+    "title": "SPA",
+    "text": "Single Page Application works with no reload page."
+  }
+]
